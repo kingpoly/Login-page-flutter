@@ -1,0 +1,30 @@
+
+{
+  "project_info": {
+    "project_number": "469818256573",
+    "project_id": "login-page-dfa7a",
+    "storage_bucket": "login-page-dfa7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469818256573:android:53df1470f7b1026bb3dbd4",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdKN_bwBEuh6TMV-eE9JSHYCw9vhLKDFc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
